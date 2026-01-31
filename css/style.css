@@ -38,3 +38,32 @@ nav a {
     margin-left: 5px;
     font-size: 14px;
 }
+
+.hero {
+    padding: 40px;
+    min-height: 300px;
+}
+
+.hq {
+    padding: 40px;
+    background: white;
+    border-top: 1px solid #ccc;
+}
+
+.hq-list {
+    display: flex;
+    gap: 60px;
+    margin-top: 20px;
+}
+
+.circle {
+    width: 120px;
+    height: 120px;
+    border: 2px solid #333;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.city {
+    text-align: center;
+}
