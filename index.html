@@ -43,6 +43,42 @@
         </div>
     </section>
 
+    <section class="message" id="message">
+        <h2>Message Us</h2>
+
+        <div class="message-container">
+            <form id="form">
+                <label for="nama">Nama:</label>
+                <input type="text" id="nama" required>
+
+                <label for="tgl">Tanggal Lahir:</label>
+                <input type="date" id="tgl" required>
+
+                <label>Jenis Kelamin:</label>
+
+                <div class="radio-group">
+                <input type="radio" name="jk" id="jk1" value="laki-laki" checked>
+                <label for="jk1">Laki-Laki</label>
+
+                <input type="radio" name="jk" id="jk2" value="perempuan">
+                <label for="jk2">Perempuan</label>
+                </div>
+
+                <label for="pesan">Pesan</label>
+                <textarea name="pesan" id="pesan" rows="4"></textarea>
+
+                <button type="submit">Submit</button>
+
+            </form>
+
+            <div class="result" id="hasil"></div>
+
+        </div>
+    </section>
+
+    <footer>
+        Created By Saiful Muhammad Salam
+    </footer>
 
     <script src="js/script.js"></script>
 </body>

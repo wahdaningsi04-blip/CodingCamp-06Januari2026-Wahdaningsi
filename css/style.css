@@ -67,3 +67,86 @@ nav a {
 .city {
     text-align: center;
 }
+
+/* MESSAGE SECTION */
+.message{
+  padding:40px;
+  border-top:1px solid #ccc;
+}
+
+.message h2{
+  margin-bottom:20px;
+}
+
+.message-container{
+  display:flex;
+  gap: 60px;
+  align-items: flex-start;
+}
+
+/* FORM */
+#form{
+  width:400px;
+  display:flex;
+  flex-direction:column;
+}
+
+#form label{
+  margin-top:10px;
+  margin-bottom:5px;
+  font-weight:600;
+}
+
+#form input[type="text"],
+#form input[type="date"],
+#form textarea{
+  width:100%;
+  padding:8px;
+  border:1px solid #aaa;
+  border-radius:4px;
+}
+
+/* RADIO GROUP */
+#form input[type="radio"]{
+  width:auto;
+  margin-right:5px;
+}
+
+.radio-group{
+  display:flex;
+  align-items:center;
+  gap:15px;
+  margin-top:5px;
+}
+
+/* BUTTON */
+#form button{
+  margin-top:15px;
+  padding:10px;
+  border:none;
+  background:#333;
+  color:white;
+  cursor:pointer;
+  border-radius:4px;
+}
+
+#form button:hover{
+  background:#555;
+}
+
+/* RESULT BOX */
+.result{
+  width:400px;
+  min-height:180px;
+  border:1px solid #333;
+  background:white;
+  padding:15px;
+  border-radius:5px;
+}
+
+footer{
+  text-align:right;
+  padding:10px 40px;
+  border-top:1px solid #ccc;
+  background:white;
+}
